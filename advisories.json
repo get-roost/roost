@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
-  "generated": "2026-12-09T20:57:24+00:00",
-  "source": "roost-catalog: endoflife.date, php.net, avisos de GitHub de php/php-src, nginx.org, httpd.apache.org y CISA KEV 2026.12.09; 2 revisado(s) a mano",
+  "generated": "2026-12-10T22:42:05+00:00",
+  "source": "roost-catalog: endoflife.date, php.net, avisos de GitHub de php/php-src, nginx.org, httpd.apache.org y CISA KEV 2026.12.10; 2 revisado(s) a mano",
   "remediation": {
     "mitigationHeader": "MITIGACIONES OFICIALES (tapon temporal, NO sustituyen al parche):",
     "realFix": "Actualiza a la ultima de tu rama: 8.2.36 / 8.3.37 / 8.4.28 / 8.5.13 / 8.6.0 (o posterior).",
@@ -568,11 +568,11 @@
           "status": "eol"
         },
         "1.30": {
-          "latest": "1.30.8",
+          "latest": "1.30.9",
           "status": "active"
         },
         "1.31": {
-          "latest": "1.31.10",
+          "latest": "1.31.11",
           "status": "active"
         }
       }
@@ -2759,6 +2759,132 @@
       "mitigations": [],
       "refs": [
         "https://github.com/php/php-src/security/advisories/GHSA-54hq-v5wp-fqgv"
+      ]
+    },
+    {
+      "id": "CVE-2026-137663",
+      "aliases": [],
+      "product": "nginx",
+      "title": "Use-after-free when discarding request body",
+      "affected": [
+        ">=0.8.21 <1.30.9",
+        ">=1.31.0 <=1.31.10"
+      ],
+      "fixedIn": {
+        "1.31": "1.31.11",
+        "1.30": "1.30.9"
+      },
+      "cvss": 0,
+      "kev": false,
+      "mitigations": [],
+      "refs": [
+        "https://my.f5.com/manage/s/article/K000163952",
+        "https://www.cve.org/CVERecord?id=CVE-2026-137663"
+      ]
+    },
+    {
+      "id": "CVE-2026-141128",
+      "aliases": [],
+      "product": "nginx",
+      "title": "Segmentation fault in TLS 1.3 keepalive connections",
+      "affected": [
+        ">=1.13.0 <1.30.9",
+        ">=1.31.0 <=1.31.10"
+      ],
+      "fixedIn": {
+        "1.31": "1.31.11",
+        "1.30": "1.30.9"
+      },
+      "cvss": 0,
+      "kev": false,
+      "mitigations": [],
+      "refs": [
+        "https://my.f5.com/manage/s/article/K000163953",
+        "https://www.cve.org/CVERecord?id=CVE-2026-141128"
+      ]
+    },
+    {
+      "id": "CVE-2026-141132",
+      "aliases": [],
+      "product": "nginx",
+      "title": "Buffer overflow when using underscores_in_headers",
+      "affected": [
+        ">=1.23.0 <1.30.9",
+        ">=1.31.0 <=1.31.10"
+      ],
+      "fixedIn": {
+        "1.31": "1.31.11",
+        "1.30": "1.30.9"
+      },
+      "cvss": 0,
+      "kev": false,
+      "mitigations": [],
+      "refs": [
+        "https://my.f5.com/manage/s/article/K000163955",
+        "https://www.cve.org/CVERecord?id=CVE-2026-141132"
+      ]
+    },
+    {
+      "id": "CVE-2026-141133",
+      "aliases": [],
+      "product": "nginx",
+      "title": "Memory disclosure via $document_root",
+      "affected": [
+        ">=0.7.44 <1.30.9",
+        ">=1.31.0 <=1.31.10"
+      ],
+      "fixedIn": {
+        "1.31": "1.31.11",
+        "1.30": "1.30.9"
+      },
+      "cvss": 0,
+      "kev": false,
+      "mitigations": [],
+      "refs": [
+        "https://my.f5.com/manage/s/article/K000163956",
+        "https://www.cve.org/CVERecord?id=CVE-2026-141133"
+      ]
+    },
+    {
+      "id": "CVE-2026-141135",
+      "aliases": [],
+      "product": "nginx",
+      "title": "Use-after-free in HTTP/3 with OCSP",
+      "affected": [
+        ">=1.25.0 <1.30.9",
+        ">=1.31.0 <=1.31.10"
+      ],
+      "fixedIn": {
+        "1.31": "1.31.11",
+        "1.30": "1.30.9"
+      },
+      "cvss": 0,
+      "kev": false,
+      "mitigations": [],
+      "refs": [
+        "https://my.f5.com/manage/s/article/K000163957",
+        "https://www.cve.org/CVERecord?id=CVE-2026-141135"
+      ]
+    },
+    {
+      "id": "CVE-2026-141138",
+      "aliases": [],
+      "product": "nginx",
+      "title": "Buffer overflow in the ngx_http_mp4_module",
+      "affected": [
+        ">=1.21.4 <1.30.9",
+        ">=1.31.0 <=1.31.10"
+      ],
+      "fixedIn": {
+        "1.31": "1.31.11",
+        "1.30": "1.30.9"
+      },
+      "cvss": 0,
+      "kev": false,
+      "mitigations": [],
+      "refs": [
+        "https://my.f5.com/manage/s/article/K000163958",
+        "https://www.cve.org/CVERecord?id=CVE-2026-141138"
       ]
     },
     {
