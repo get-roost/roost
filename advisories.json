@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "generated": "2026-12-16T02:19:49+00:00",
+  "generated": "2026-12-16T17:13:59+00:00",
   "source": "roost-catalog: endoflife.date, php.net, avisos de GitHub de php/php-src, nginx.org, httpd.apache.org y CISA KEV 2026.12.15; 2 revisado(s) a mano",
   "remediation": {
     "mitigationHeader": "MITIGACIONES OFICIALES (tapon temporal, NO sustituyen al parche):",
