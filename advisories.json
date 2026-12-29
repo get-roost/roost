@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
-  "generated": "2026-12-28T16:38:17+00:00",
-  "source": "roost-catalog: endoflife.date, php.net, avisos de GitHub de php/php-src, nginx.org, httpd.apache.org y CISA KEV 2026.12.23; 2 revisado(s) a mano",
+  "generated": "2026-12-29T15:00:02+00:00",
+  "source": "roost-catalog: endoflife.date, php.net, avisos de GitHub de php/php-src, nginx.org, httpd.apache.org y CISA KEV 2026.12.28; 2 revisado(s) a mano",
   "remediation": {
     "mitigationHeader": "MITIGACIONES OFICIALES (tapon temporal, NO sustituyen al parche):",
     "realFix": "Actualiza a la ultima de tu rama: 8.2.37 / 8.3.38 / 8.4.29 / 8.5.14 / 8.6.1 (o posterior).",
