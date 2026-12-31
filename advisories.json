@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.1.0",
-  "generated": "2026-12-30T14:18:12+00:00",
-  "source": "roost-catalog: endoflife.date, php.net, avisos de GitHub de php/php-src, nginx.org, httpd.apache.org y CISA KEV 2026.12.29; 2 revisado(s) a mano",
+  "generated": "2026-12-31T14:31:03+00:00",
+  "source": "roost-catalog: endoflife.date, php.net, avisos de GitHub de php/php-src, nginx.org, httpd.apache.org y CISA KEV 2026.12.30; 2 revisado(s) a mano",
   "remediation": {
     "mitigationHeader": "MITIGACIONES OFICIALES (tapon temporal, NO sustituyen al parche):",
-    "realFix": "Actualiza a la ultima de tu rama: 8.2.37 / 8.3.38 / 8.4.29 / 8.5.14 / 8.6.1 (o posterior).",
+    "realFix": "Actualiza a la ultima de tu rama: 8.3.38 / 8.4.29 / 8.5.14 / 8.6.1 (o posterior).",
     "note": "El que te expone en web es el php-fpm/apache (el que sirva tu sitio), no necesariamente el CLI. Revisa cual sirve tu web."
   },
   "products": {
@@ -109,8 +109,7 @@
         "8.2": {
           "latest": "8.2.37",
           "eol": "2026-12-31",
-          "securityUntil": "2026-12-31",
-          "status": "security"
+          "status": "eol"
         },
         "8.3": {
           "latest": "8.3.38",
@@ -121,7 +120,8 @@
         "8.4": {
           "latest": "8.4.29",
           "eol": "2028-12-31",
-          "status": "active"
+          "securityUntil": "2028-12-31",
+          "status": "security"
         },
         "8.5": {
           "latest": "8.5.14",
@@ -405,7 +405,7 @@
         "13.0": {
           "latest": "13.0.2",
           "eol": "2026-12-31",
-          "status": "active"
+          "status": "eol"
         },
         "13.1": {
           "latest": "13.1.2",
